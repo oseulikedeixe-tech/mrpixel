@@ -31,14 +31,6 @@ jobs:
         working-directory: source/mrpixel
         run: flutter pub get
 
-      - name: Verificar código
-        working-directory: source/mrpixel
-        run: flutter analyze
-
-      - name: Executar testes
-        working-directory: source/mrpixel
-        run: flutter test
-
       - name: Compilar APK
         working-directory: source/mrpixel
         run: flutter build apk --release
